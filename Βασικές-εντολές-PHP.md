@@ -1,4 +1,4 @@
-# Εντολές Ελέγχου
+# 🔷 Εντολές Ελέγχου
 
 ### if:
 
@@ -37,7 +37,7 @@ $result = match ($value) {
 };
 ```
 
-# Εντολές Επανάληψης
+# 🔷 Εντολές Επανάληψης
 
 ### for:
 
@@ -73,3 +73,24 @@ do {
   //...
 } while ($condition);
 ```
+
+# 🔷 Τελεστές:
+
+## Α) Αριθμητικοί ([manual](https://www.php.net/manual/en/language.operators.arithmetic.php))
+
+```php
++, -, *, /, %, **
+```
+
+## B) Συγκριτικοί ([manual](https://www.php.net/manual/en/language.operators.comparison.php))
+
+```php
+==, !=, >, >=, <, <=, ===, <=>
+```
+
+## B) Λογικοί ([manual](https://www.php.net/manual/en/language.operators.comparison.php))
+
+```php
+&&, ||, !
+```
+
