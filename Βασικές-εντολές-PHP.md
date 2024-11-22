@@ -50,7 +50,7 @@ for ($i = 1; $i <= 10; $i++) {
 ### foreach
 
 ```php
-$a = [10,20,30]
+$a = [10,20,30];
 foreach ($a as $value) {
   echo $value;
 }
@@ -93,4 +93,6 @@ do {
 ```php
 &&, ||, !
 ```
+
+# Arrays ([docs](https://www.php.net/manual/en/book.array.php))
 
